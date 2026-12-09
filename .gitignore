@@ -1,0 +1,6 @@
+# .gitignore — one-sentence-debugging-rule
+node_modules/
+output/
+entry.txt
+.DS_Store
+*.log
